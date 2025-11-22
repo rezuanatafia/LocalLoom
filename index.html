@@ -10,17 +10,24 @@
   <link rel="stylesheet" href="index.css"> 
 </head>
 <body>
-  <header class="navbar">
-    <div class="logo">
-      <img src="logo.png" alt="LocalLoom Logo" class="logo-img">
-      <h1>Local<span>Loom</span></h1>
-    </div>
-
-    <div class="nav-actions">
-      <button class="sign-in">Sign in</button>
-      <button class="sign-up">Sign Up</button>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <img src="logo.png" alt="LocalLoom Logo">
+        <h1>LocalLoom</h1>
+      </div>
+      
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="event-planner.html">Explore</a></li>
+          <li><a href="restaurant.html">Popular Cuisines</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
+   
 
   <section class="hero">
     <div class="hero-img">
@@ -30,6 +37,10 @@
     <input type="text" placeholder="Search for food, restaurants, or events...">
     <button>Search</button>
     </div>
+
+  <!----------
+   HERO SECTION 
+   ---------->
 
     <div class="hero-text">
         <h1>Find Your Next <span>Bite</span><br>In Just <span>Seconds</span></h1>
@@ -52,24 +63,13 @@
   </a>
 
   <!-- Card 2 (Right image, left text) -->
-  <a href="#" class="category-card reverse">
+  <a href="restaurant.html" class="category-card">
     <div class="card-image">
       <img src="restaurant.avif" alt="Restaurants">
     </div>
     <div class="card-text">
       <h3>Restaurants</h3>
       <p>Discover the best food spots.</p>
-    </div>
-  </a>
-
-  <!-- Card 3 (Left image, right text) -->
-  <a href="#" class="category-card">
-    <div class="card-image">
-      <img src="food.jpg" alt="Food">
-    </div>
-    <div class="card-text">
-      <h3>Food</h3>
-      <p>Delicious treats delivered.</p>
     </div>
   </a>
 
@@ -101,7 +101,9 @@
   </div>
 </section>
 
-
+<!--------------------
+------FOOTER--------- 
+-------------------->
 
 
 <footer class="footer">
