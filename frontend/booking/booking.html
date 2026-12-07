@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Your Table</title>
+  <link rel="stylesheet" href="/booking/booking.css">
+</head>
+<body>
+
+<section class="event-booking">
+  <h1>Book Your Table</h1>
+
+  <form class="booking-form">
+    <!-- Date -->
+    <div class="form-card">
+      <h3>Select Date</h3>
+      <input type="date" id="bookingDate" required>
+    </div>
+
+    <!-- Time -->
+    <div class="form-card">
+      <h3>Select Time</h3>
+      <input type="time" id="bookingTime" required>
+    </div>
+
+    <!-- Number of Guests -->
+    <div class="form-card">
+      <h3>Number of Guests</h3>
+      <input type="number" id="numPeople" placeholder="Enter number of guests" min="1" required>
+    </div>
+
+    <!-- Additional Instructions -->
+    <div class="form-card">
+      <h3>Additional Instructions</h3>
+      <textarea id="instructions" placeholder="List the items you want..."></textarea>
+    </div>
+
+    <button class="submit-btn" id="submitBtn">Continue to Summary</button>
+
+    <div id="confirmationPopup" class="popup">
+      <p>Your table has been reserved successfully!</p>
+      <button id="okBtn" type ="button">OK</button>
+    </div>
+  </form>
+</section>
+
+<script>
+  const form = document.querySelector(".booking-form");
+  const popup = document.getElementById("confirmationPopup");
+  const okBtn = document.getElementById("okBtn");
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const bookingDate = document.getElementById("bookingDate").value;
+    const bookingTime = document.getElementById("bookingTime").value;
+
+    // Get restaurant_id from query string
+    const urlParams = new URLSearchParams(window.location.search);
+    const restaurantId = Number(urlParams.get("res_id"));
+    const userId = Number(localStorage.getItem("user_id"));
+
+    if (!userId) {
+      alert("You must be logged in to book a restaurant.");
+      return;
+    }
+
+    try {
+      const bookingRes = await fetch("http://127.0.0.1:5500/api/booking", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+     
+        body: JSON.stringify({
+        user_id: userId,
+        res_id: restaurantId,
+        booking_date: bookingDate,
+        booking_time: bookingTime
+      })
+      });
+
+      // Try parsing JSON safely
+      if (!bookingRes.ok) {
+        throw new Error("Backend returned an error page instead of JSON");
+      }
+
+      const result = await bookingRes.json();
+
+      if (result.message) {
+        popup.style.display = "block";
+      } else {
+        alert("Error booking restaurant. Please try again.");
+      }
+    } catch (err) {
+      console.error(err);
+      alert("Error connecting to backend. Make sure server is running.");
+    }
+  });
+
+  // Close confirmation popup
+    okBtn.addEventListener("click", () => {
+    popup.style.display = "none";
+    form.reset();
+    window.location.href = "/index/index.html#Explore";
+  });
+</script>
+
+</body>
+</html>

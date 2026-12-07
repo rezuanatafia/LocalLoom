@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LocalLoom</title>
+
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="/images/apple-touch-icon.png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/index/index.css">
+</head>
+
+<body>
+<header>
+  <div class="container">
+    <div class="logo">
+      <img src="/images/logo.png" alt="LocalLoom Logo">
+      <h1>LocalLoom</h1>
+    </div>
+
+
+      <nav>
+        <ul class="nav-links">
+          
+          <li><a href="/mybooking/mybooking.html">My Bookings</a></li>
+          <li>
+           <a href="/login/login.html" class="login-btn" id="authBtn">Login</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+</header>
+
+<section class="hero">
+  <div class="hero-img">
+    <img src="/images/hero.jpg" alt="Food hero image">
+  </div>
+
+  <div class="hero-text">
+    <h1>Find Your Next <span>Bite</span><br>In Just <span>Seconds</span></h1>
+    <p>Your city’s flavors brought together in one place.</p>
+  </div>
+</section>
+
+<h2 class="section-heading" id="Explore">Explore</h2>
+
+<div class="explore-search">
+  <input type="text" id="siteSearch" placeholder="Search restaurants or food..." />
+  <button id="searchBtn">Search</button>
+  <button id="clearBtn">Clear</button>
+</div>
+
+<section class="category-section">
+  <div class="category-card event-card">
+  </div>
+</section>
+
+<div class="blur-overlay"></div>
+
+<section class="restaurants">
+  <div class="container">
+    <div class="restaurant-grid">
+      <div class="restaurant-card">
+        <h3>Book Popular Restaurants in Town</h3>
+        <div class="res-grid"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="event-hero">
+  <div class="event-hero-text">
+    <h1 id="PopularCuisines">Popular Cuisines</h1>
+  </div>
+</section>
+
+<section class="cuisine-slider">
+  <button class="slide-btn left" id="slideLeft">&#10094;</button>
+
+  <div class="cuisine-track" id="cuisineTrack">
+    <div class="cuisine-card">
+      <img class="image" src="/images/burger.webp">
+      <div class="content">
+        <img src="/images/burger-alt.png">
+        <h3>Burger</h3>
+      </div>
+    </div>
+
+    <div class="cuisine-card">
+      <img class="image" src="/images/pizza.jpg">
+      <div class="content">
+        <img src="/images/pizza-alt.png">
+        <h3>Pizza</h3>
+      </div>
+    </div>
+
+    <div class="cuisine-card">
+      <img class="image" src="/images/kacchi.webp">
+      <div class="content">
+        <img src="/images/bowl-rice.png">
+        <h3>Kacchi</h3>
+      </div>
+    </div>
+
+<div class="cuisine-card">
+      <img class="image" src="/images/lassi.jpg" alt="Lassi">
+      <div class="content">
+        <img src="/images/beverage.webp" alt="">
+        <h3>Lassi</h3>
+      </div>
+    </div>
+
+    <div class="cuisine-card">
+      <img class="image" src="/images/friedrice.jpg" alt="Fried Rice">
+      <div class="content">
+        <img src="/images/bowl-rice.png" alt="">
+        <h3>Fried Rice</h3>
+      </div>
+    </div>
+  
+
+  <div class="cuisine-card">
+      <img class="image" src="/images/kebab.jpg" alt="Kebab">
+      <div class="content">
+        <img src="/images/meat.png" alt="">
+        <h3>Kebab</h3>
+      </div>
+    </div>
+    <div class="cuisine-card">
+      <img class="image" src="/images/fuchka.webp">
+      <div class="content">
+        <img src="/images/bowl-noodles-alt.png">
+        <h3>Fuchka</h3>
+      </div>
+    </div>
+
+
+    
+  </div>
+
+  <button class="slide-btn right" id="slideRight">&#10095;</button>
+</section>
+
+<footer class="footer">
+  <p class="footer-bottom">© 2025 LocalLoom. All rights reserved.</p>
+</footer>
+
+<script src="/index/index.js"></script>
+</body>
+</html>
