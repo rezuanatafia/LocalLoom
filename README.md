@@ -1,44 +1,171 @@
 # LocalLoom – Restaurant Booking App
 
-LocalLoom is a full-stack web app that helps people in Chattogram discover restaurants and reserve tables online. Users can browse restaurants, search for them, and manage their reservations from one place.
+LocalLoom is a full-stack web application that helps users discover restaurants in Chattogram and reserve tables online.
 
-**Team members are :** 
+## Team Members
+
 - Rezuana Tafia
 - Ziana Akther
 - Shahrier Efaz
 
-## About the project
-Visitors can browse the restaurant list freely, but they must **sign up and log in** before they can book a table. After logging in, a user can pick a restaurant, choose a date and time, and confirm the reservation. All bookings are saved in a MySQL database and shown on the user's own "My Bookings" page.
+## About the Project
+
+Users can browse restaurants without creating an account. However, they must sign up and log in before making a reservation.
+
+After logging in, users can select a restaurant, choose a date and time, and confirm their booking. All reservations are stored in a MySQL database and displayed on the user's personal **My Bookings** page.
 
 ## Features
-- **User accounts:** sign up and log in
-- **Search restaurants** by name, cuisine, venue or occasion (for example birthday, anniversary or corporate events)
-- **Book a table** by choosing a restaurant, date and time (login required)
-- **My Bookings dashboard:** view all your reservations with date, time and restaurant
-- **Cancel a booking:** delete a reservation you no longer need
-- **Database-backed:** restaurants, users and bookings are stored in MySQL
+
+- **User Authentication:** Users can sign up and log in.
+- **Restaurant Discovery:** Browse available restaurants.
+- **Restaurant Search:** Search restaurants by name, cuisine, venue, or occasion, such as birthdays, anniversaries, and corporate events.
+- **Table Reservation:** Choose a restaurant, date, and time to reserve a table.
+- **My Bookings Dashboard:** View personal reservations with restaurant names, dates, and times.
+- **Booking Cancellation:** Cancel existing reservations.
+- **Database Integration:** Store user accounts, restaurant information, and bookings in MySQL.
 
 ## Screenshots
-![Home page](screenshots/home.png)
-![Restaurants page](screenshots/restaurants.png)
-![Login page](screenshots/login.png)
-![Booking page](screenshots/booking.png)
-![My bookings](screenshots/mybookings.png)
 
-## Built with
-HTML, CSS, JavaScript, Node.js, Express, MySQL
+### 1. Home Page
 
-## How to run
-1. Install Node.js and MySQL.
-2. Create the database by running `database.sql` in MySQL.
-3. In the `backend` folder, create a `.env` file:
-   ```
-   DB_PASSWORD=your_mysql_password
-   ```
-4. Install and start:
-   ```
-   cd backend
-   npm install
-   node server.js
-   ```
-5. Open http://127.0.0.1:5500/ in your browser.
+![Home Page](screenshots/home.png)
+
+### 2. Restaurants Page
+
+![Restaurants Page](screenshots/restaurants.png)
+
+### 3. Login Page
+
+![Login Page](screenshots/login.png)
+
+### 4. Booking Page
+
+![Booking Page](screenshots/booking.png)
+
+### 5. My Bookings Page
+
+![My Bookings Page](screenshots/mybooking.png)
+
+## Technologies Used
+
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+
+**Backend**
+- Node.js
+- Express.js
+
+**Database**
+- MySQL
+
+## Project Structure
+
+```text
+LocalLoom/
+│
+├── backend/
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── db.js
+│   ├── server.js
+│   ├── package.json
+│   └── package-lock.json
+│
+├── frontend/
+│   ├── booking/
+│   ├── images/
+│   ├── index/
+│   ├── login/
+│   ├── mybooking/
+│   └── restaurant/
+│
+├── screenshots/
+│   ├── home.png
+│   ├── restaurants.png
+│   ├── login.png
+│   ├── booking.png
+│   └── mybooking.png
+│
+├── database.sql
+├── README.md
+└── .gitignore
+```
+
+## Getting Started
+
+### Prerequisites
+
+Make sure you have installed:
+
+- [Node.js](https://nodejs.org/)
+- [MySQL](https://www.mysql.com/)
+- A code editor such as [Visual Studio Code](https://code.visualstudio.com/)
+
+### Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/rezuanatafia/LocalLoom.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd LocalLoom
+```
+
+**3. Set up the database**
+
+Open MySQL and execute the `database.sql` file to create the required database and tables.
+
+**4. Configure environment variables**
+
+Navigate to the backend directory:
+
+```bash
+cd backend
+```
+
+Create a `.env` file inside the backend folder and add your MySQL password:
+
+```env
+DB_PASSWORD=your_mysql_password
+```
+
+Replace `your_mysql_password` with your actual MySQL password.
+
+**5. Install backend dependencies**
+
+```bash
+npm install
+```
+
+**6. Start the backend server**
+
+```bash
+node server.js
+```
+
+**7. Run the frontend**
+
+Open the frontend using VS Code Live Server or another local development server.
+
+If using Live Server, visit:
+
+```text
+http://127.0.0.1:5500/
+```
+
+## Future Improvements
+
+- Improve the user interface and responsiveness.
+- Add more restaurant discovery options.
+- Enhance the reservation management system.
+
+---
+
+**LocalLoom** – Discover restaurants. Reserve your table. Enjoy your experience.

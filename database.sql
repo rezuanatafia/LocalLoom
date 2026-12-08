@@ -21,7 +21,7 @@ CREATE TABLE Restaurants(
     opening_hours VARCHAR(100),
     rating DECIMAL(2,1),
     descrip TEXT
-)
+);
 
 CREATE TABLE bookings (
   booking_id INT AUTO_INCREMENT PRIMARY KEY,
